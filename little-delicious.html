@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Delicious — Flavors of Philly</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">Flavors of Philly</a>
+    <div class="navbar-links">
+      <a href="little-delicious.html" class="active">Little Delicious</a>
+      <a href="ralphs-italian.html">Ralph's Italian Restaurant</a>
+      <a href="tequilas.html">Tequilas</a>
+    </div>
+  </nav>
+
+  <div class="restaurant-hero" style="background-image: url('https://images.unsplash.com/photo-1532635241-17e820acc59f?w=1400&q=80');"></div>
+
+  <div class="section">
+
+    <!-- Info -->
+    <div class="restaurant-info">
+      <div class="restaurant-details">
+        <h1>Little Delicious</h1>
+        <div class="info-row">
+          <span class="info-label">Cuisine:</span>
+          <span>Jamaican</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Neighborhood:</span>
+          <span>Southwest Philadelphia</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Established:</span>
+          <span>1999</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Address:</span>
+          <span>4821 Woodland Avenue, Philadelphia, PA</span>
+        </div>
+      </div>
+      <div class="restaurant-description">
+        <p>A local staple for over 25 years, known for its authentic jerk chicken, curry goat, and oxtails. Casual counter-service vibe with generous portions that keep the community coming back.</p>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-section">
+      <h2>How to Get Here</h2>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps?q=4821+Woodland+Avenue,+Philadelphia,+PA&output=embed"
+          allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+      <a class="map-link" href="https://www.google.com/maps/dir/?api=1&destination=4821+Woodland+Avenue+Philadelphia+PA" target="_blank">
+        Open directions in Google Maps &rarr;
+      </a>
+    </div>
+
+    <!-- Reviews -->
+    <div class="review-section">
+      <h2>Leave a Review</h2>
+      <form class="review-form" id="reviewForm">
+        <div class="form-group">
+          <label for="reviewName">Your Name</label>
+          <input type="text" id="reviewName" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-rating">
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+            <span class="star">&#9734;</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="reviewText">Your Review</label>
+          <textarea id="reviewText" placeholder="Share your experience..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Submit Review</button>
+      </form>
+
+      <div class="reviews-list">
+        <h3>Customer Reviews (<span id="reviewCount">0</span>)</h3>
+        <div id="reviewsList"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    &copy; 2026 Flavors of Philly. A Cultural Food Journey celebrating Philadelphia's culinary heritage.
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>initReviewForm("little-delicious");</script>
+
+</body>
+</html>
