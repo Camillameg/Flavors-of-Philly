@@ -12,11 +12,15 @@
   --text: #2d2d2d;
   --text-muted: #6c6c6c;
   --white: #ffffff;
-  --shadow: 0 2px 20px rgba(0,0,0,0.08);
+  --shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
   --radius: 12px;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
   font-family: 'Inter', sans-serif;
@@ -25,11 +29,16 @@ body {
   line-height: 1.6;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: 'Playfair Display', serif;
 }
 
-a { text-decoration: none; color: inherit; }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
 /* ── Navbar ── */
 .navbar {
@@ -42,7 +51,7 @@ a { text-decoration: none; color: inherit; }
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .navbar-brand {
@@ -68,7 +77,7 @@ a { text-decoration: none; color: inherit; }
 
 .navbar-links a:hover,
 .navbar-links a.active {
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 /* ── Hero Section ── */
@@ -88,7 +97,7 @@ a { text-decoration: none; color: inherit; }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(233,30,99,0.7), rgba(194,24,91,0.5));
+  background: linear-gradient(135deg, rgba(233, 30, 99, 0.7), rgba(194, 24, 91, 0.5));
 }
 
 .hero-content {
@@ -101,7 +110,7 @@ a { text-decoration: none; color: inherit; }
 .hero h1 {
   font-size: 3rem;
   margin-bottom: 0.5rem;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
 }
 
 .hero p {
@@ -172,7 +181,7 @@ a { text-decoration: none; color: inherit; }
 
 .restaurant-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 }
 
 .restaurant-card img {
@@ -187,7 +196,7 @@ a { text-decoration: none; color: inherit; }
   left: 0;
   right: 0;
   padding: 1.5rem;
-  background: linear-gradient(transparent, rgba(0,0,0,0.75));
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
   color: var(--white);
 }
 
@@ -230,7 +239,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ── Restaurant Detail Page ── */
 .restaurant-hero {
-  height: 350px;
+  height: 500px;
   background-size: cover;
   background-position: center;
   position: relative;
@@ -240,7 +249,7 @@ a { text-decoration: none; color: inherit; }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(transparent 40%, rgba(0,0,0,0.6));
+  background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.6));
 }
 
 .restaurant-info {
@@ -465,11 +474,32 @@ a { text-decoration: none; color: inherit; }
 
 /* ── Responsive ── */
 @media (max-width: 768px) {
-  .hero h1 { font-size: 2rem; }
-  .hero { height: 350px; }
-  .why-grid { grid-template-columns: 1fr; }
-  .restaurant-info { grid-template-columns: 1fr; }
-  .navbar { padding: 0 1rem; }
-  .navbar-links a { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
-  .section { padding: 2rem 1rem; }
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero {
+    height: 350px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant-info {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    padding: 0 1rem;
+  }
+
+  .navbar-links a {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .section {
+    padding: 2rem 1rem;
+  }
 }
